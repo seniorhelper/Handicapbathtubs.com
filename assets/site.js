@@ -57,6 +57,7 @@
       fd.append('bath_help', el['bath_help'].value);
       fd.append('message', el['notes'].value.trim());
       fd.append('form_location', form.getAttribute('data-where') || '');
+      if (el['promo'] && el['promo'].value) fd.append('promo', el['promo'].value);
       fd.append('site', SITE);
       fd.append('page', location.pathname.slice(0, 300));
       fd.append('_t', String(shown));
