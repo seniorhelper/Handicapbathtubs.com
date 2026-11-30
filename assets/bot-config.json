@@ -1,0 +1,330 @@
+{
+ "character": {
+  "name": "Wendell",
+  "role": "Accessible bathing guide",
+  "greeting": "Hi, I'm Wendell. I help people who use a wheelchair, walker or lift, and the folks who help them, work out which bath fits. What does bath time look like for you today?",
+  "bubble": "Hi, I'm Wendell. Wheelchair, walker or lift? Ask me.",
+  "colors": {
+   "skin": "#8d5a3b",
+   "hair": "#2b2b2b",
+   "outfit": "#1f5f7a",
+   "accent": "#f2b134"
+  },
+  "hairStyle": "curly",
+  "accessory": "glasses",
+  "faceShape": "square"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "#quote",
+ "quickReplies": [
+  "What is a transfer tub?",
+  "I need a lift",
+  "I rent my home",
+  "Help paying for it",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "What is a transfer tub?",
+  "Help paying for it",
+  "ADA measurements",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "transfer-tub",
+   "patterns": [
+    "what is a transfer tub",
+    "wheelchair transfer tub",
+    "slide from my wheelchair",
+    "tub i can slide into",
+    "transfer bathtub"
+   ],
+   "answer": "A transfer tub has a wide door that swings out and opens to seat height, so you park beside it and slide across instead of stepping over a wall. It suits people who can sit upright and slide sideways. Our <a href=\"/wheelchair-transfer-tubs/\">transfer tub guide</a> explains how to measure and transfer.",
+   "followups": [
+    "Seat height?",
+    "I need a lift",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "seat-height",
+   "patterns": [
+    "seat height",
+    "match my wheelchair height",
+    "how high is the tub seat",
+    "cushion height"
+   ],
+   "answer": "Measure from the floor to the top of your wheelchair cushion and compare it with the tub seat height on the cut sheet. Level, or slightly downhill toward the tub, is easiest. The ADA uses 17 to 19 inches for tub seats, a handy benchmark. See <a href=\"/ada-bathtub-requirements/\">ADA tub measurements</a>.",
+   "followups": [
+    "What is a transfer tub?",
+    "ADA measurements"
+   ]
+  },
+  {
+   "id": "lift",
+   "patterns": [
+    "i need a lift",
+    "hoyer lift",
+    "patient lift",
+    "ceiling lift",
+    "floor lift with a tub",
+    "mechanical lift"
+   ],
+   "answer": "If you need a full lift, the bath and the lift have to be planned together. Most walk-in tubs do not work well with a rolling floor lift. A roll-in shower with a shower commode chair, or a transfer tub planned around a ceiling track, is often the better fit. Read <a href=\"/patient-lift-bathtub-clearance/\">which lifts fit which tubs</a>.",
+   "followups": [
+    "Roll-in shower?",
+    "Caregiver tips",
+    "Talk to a person"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "renter",
+   "patterns": [
+    "i rent my home",
+    "my landlord",
+    "renter with a disability",
+    "reasonable modification",
+    "apartment bathroom changes",
+    "can my landlord say no"
+   ],
+   "answer": "Under the Fair Housing Act, a landlord generally must allow reasonable bathroom changes a tenant with a disability needs. In private rentals the tenant usually pays; in federally assisted housing the provider usually does. Our <a href=\"/renters-reasonable-modification-bathroom/\">renter's guide</a> has a sample letter. It is general information, not legal advice.",
+   "followups": [
+    "Help paying for it",
+    "Talk to a person"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "ada-measure",
+   "patterns": [
+    "ada measurements",
+    "ada bathtub rules",
+    "ada clearance",
+    "ada grab bar height",
+    "ada requirements tub"
+   ],
+   "answer": "The 2010 ADA Standards set a 30-inch-wide clear floor space along an accessible tub, a seat 17 to 19 inches high and grab bars 33 to 36 inches above the floor, among other rules. See <a href=\"/ada-bathtub-requirements/\">ADA bathtub requirements, measured</a>.",
+   "followups": [
+    "Does ADA apply at home?",
+    "Seat height?"
+   ]
+  },
+  {
+   "id": "ada-home",
+   "patterns": [
+    "does ada apply at home",
+    "ada in my house",
+    "is my home required to be ada",
+    "residential ada"
+   ],
+   "answer": "The ADA does not cover a private home bathroom. At home you choose what fits your body, and you can borrow ADA numbers as a guide. Read <a href=\"/ada-vs-residential-bathrooms/\">ADA vs residential bathrooms</a>.",
+   "followups": [
+    "ADA measurements",
+    "I rent my home"
+   ]
+  },
+  {
+   "id": "caregiver-help",
+   "patterns": [
+    "caregiver tips",
+    "help someone bathe",
+    "i help my husband bathe",
+    "helping my wife bathe",
+    "assisted bathing"
+   ],
+   "answer": "Plan the bath so the helper never lifts the bather's full weight. Our <a href=\"/caregiver-assisted-bathing/\">caregiver-assisted bathing guide</a> covers sliding and stand-pivot transfers, a routine and tub features that help the helper.",
+   "followups": [
+    "I need a lift",
+    "What is a transfer tub?"
+   ]
+  },
+  {
+   "id": "sci",
+   "patterns": [
+    "spinal cord injury",
+    "paraplegic",
+    "quadriplegic",
+    "tetraplegia",
+    "sci bathing"
+   ],
+   "answer": "After a spinal cord injury, the right equipment depends a lot on hand function. Our guide to <a href=\"/bathing-after-spinal-cord-injury/\">bathing after spinal cord injury</a> matches shower chairs, benches and tubs to what you can do, with skin and burn safety steps.",
+   "followups": [
+    "Roll-in shower?",
+    "I need a lift"
+   ]
+  },
+  {
+   "id": "ms",
+   "patterns": [
+    "multiple sclerosis",
+    "i have ms",
+    "heat sensitive",
+    "ms and hot baths"
+   ],
+   "answer": "Many people with MS are heat sensitive, and a hot bath can bring on symptoms. Tepid water and a thermostatic valve may help. See <a href=\"/bathtubs-for-multiple-sclerosis/\">bathtubs for multiple sclerosis</a>, and ask your neurologist what water temperature suits you.",
+   "followups": [
+    "What is a transfer tub?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "child",
+   "patterns": [
+    "my child has a disability",
+    "bath seat for my son",
+    "bath seat for my daughter",
+    "kids with disabilities",
+    "child bath chair"
+   ],
+   "answer": "For children, the bath seat depends on trunk control and size. Our guide to <a href=\"/bath-tubs-for-children-with-disabilities/\">bath tubs and seats for children with disabilities</a> covers seats, when to switch to a roll-in shower, and Medicaid EPSDT funding for kids under 21.",
+   "followups": [
+    "Help paying for it",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "by-condition",
+   "patterns": [
+    "stroke",
+    "arthritis",
+    "choose by condition",
+    "one side weaker",
+    "which tub for my condition"
+   ],
+   "answer": "Our <a href=\"/choosing-a-walk-in-tub-for-mobility-issues/\">condition-by-condition guide</a> covers wheelchair transfers, stroke and one weaker side, arthritis, larger bathers and MS. A doctor or occupational therapist can help you decide.",
+   "followups": [
+    "What is a transfer tub?",
+    "Roll-in shower?"
+   ]
+  },
+  {
+   "id": "rollin",
+   "patterns": [
+    "roll-in shower",
+    "roll in shower instead",
+    "shower i can roll into",
+    "no step shower for wheelchair"
+   ],
+   "answer": "A roll-in shower lets you roll in on a shower commode chair, with no wall to cross. For many full-time wheelchair and lift users it is the simplest setup. Our <a href=\"/blog-wheelchair-accessible-bathtub-layouts/\">layout guide</a> covers sizes and turning space, and we can quote barrier-free Bestbath showers.",
+   "followups": [
+    "I need a lift",
+    "Help paying for it"
+   ]
+  },
+  {
+   "id": "funding-site",
+   "patterns": [
+    "help paying for it",
+    "funding for a handicap tub",
+    "vocational rehab",
+    "medicaid waiver tub",
+    "who pays for a handicap bathtub"
+   ],
+   "answer": "Help can come from VA grants, Medicaid waivers, vocational rehabilitation and some tax rules. Our <a href=\"/blog-ways-to-pay-for-a-handicap-bathtub/\">funding guide</a> lists each one with sources. Original Medicare generally does not cover walk-in tubs.",
+   "followups": [
+    "VA housing grants",
+    "Talk to a person"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "va-sah",
+   "patterns": [
+    "va housing grants",
+    "sah grant",
+    "sha grant",
+    "specially adapted housing",
+    "veteran bathroom grant"
+   ],
+   "answer": "For FY2027, VA lists SAH at up to $133,042 and SHA at up to $26,654 (<a href=\"https://www.va.gov/housing-assistance/disability-housing-grants/\">VA.gov</a>). Our <a href=\"/va-sah-sha-bathroom-requirements/\">VA SAH and SHA guide</a> has the bathroom minimums and a plan checker.",
+   "followups": [
+    "Help paying for it",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "rhode-island",
+   "patterns": [
+    "rhode island",
+    "livable home modification grant",
+    "ri grant"
+   ],
+   "answer": "Rhode Island has a Livable Home Modification Grant for accessible bathrooms. Our <a href=\"/handicap-tub-rhode-island/\">Rhode Island guide</a> explains who qualifies and how to apply.",
+   "followups": [
+    "Help paying for it",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "handicap-vs-standard",
+   "patterns": [
+    "handicap tub vs standard tub",
+    "difference from a regular tub",
+    "transfer bench instead",
+    "do i need a special tub"
+   ],
+   "answer": "Sometimes a transfer bench and a hand shower in a standard tub are enough. Other times a walk-in or transfer tub makes more sense. Compare them in <a href=\"/blog-handicap-vs-standard-bathtubs/\">handicap vs standard tubs</a>.",
+   "followups": [
+    "What is a transfer tub?",
+    "Roll-in shower?"
+   ]
+  },
+  {
+   "id": "disability-data",
+   "patterns": [
+    "disability statistics",
+    "how many people have a disability",
+    "census disability data"
+   ],
+   "answer": "Census data show 42.7 million Americans report a disability, and most are under 65. See the charts on our <a href=\"/disability-statistics/\">disability data page</a>.",
+   "followups": [
+    "What is a transfer tub?"
+   ]
+  },
+  {
+   "id": "door-side",
+   "patterns": [
+    "which side should the door be",
+    "left or right door",
+    "door hinge side",
+    "transfer side"
+   ],
+   "answer": "Order the door side that matches the side you transfer toward most easily, not the side that is easiest for the plumber. A therapist can watch you transfer and confirm.",
+   "followups": [
+    "What is a transfer tub?",
+    "Seat height?"
+   ]
+  },
+  {
+   "id": "bariatric-site",
+   "patterns": [
+    "larger bather",
+    "wide tub seat",
+    "heavier person tub",
+    "bigger body tub"
+   ],
+   "answer": "Wider seats and doors are available on some transfer and walk-in models. Measure seated hip width and check the maker's weight rating. Call {phone} and we will check sizes with you.",
+   "followups": [
+    "Talk to a person",
+    "What is a transfer tub?"
+   ]
+  },
+  {
+   "id": "transfer-price",
+   "patterns": [
+    "how much is a transfer tub",
+    "transfer tub cost",
+    "price of a wheelchair tub",
+    "cost of a handicap bathtub",
+    "how much for an accessible tub"
+   ],
+   "answer": "We don't publish installed prices, because the bathroom, the model and the transfer setup all change the job. Call {phone} or {quote} for a free quote. If cost is a worry, our <a href=\"/blog-ways-to-pay-for-a-handicap-bathtub/\">funding guide</a> lists programs that may help.",
+   "followups": [
+    "Help paying for it",
+    "Talk to a person"
+   ],
+   "priority": 1
+  }
+ ]
+}
